@@ -15,8 +15,8 @@ func main() {
 	http.HandleFunc("/signal", handleWebSocket)
 
 	// Start server
-	log.Println("WebRTC signaling server starting on :9090")
-	if err := http.ListenAndServe(":9090", nil); err != nil {
+	log.Println("WebRTC signaling server starting on :8080")
+	if err := http.ListenAndServe(":8080", nil); err != nil {
 		log.Fatal("Server error:", err)
 	}
 }
